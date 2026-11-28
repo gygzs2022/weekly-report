@@ -1,0 +1,14 @@
+# 周报管理系统 · Apache 配置
+# 若服务器是 Nginx，请改用对应规则（见部署说明）
+
+Options -Indexes
+DirectoryIndex index.php
+
+<IfModule mod_headers.c>
+  # 内部系统，禁止搜索引擎抓取
+  Header set X-Robots-Tag "noindex, nofollow, noarchive"
+</IfModule>
+
+# 禁止直接访问源码/配置/数据/备份目录
+RedirectMatch 404 ^/(app|config|data|sql)/
+RedirectMatch 404 \.(sql|log|md|json|lock)$

@@ -1,0 +1,30 @@
+# robots.txt —— 禁止所有搜索引擎抓取整站
+# 本站是内部办公系统，无需被搜索引擎收录
+
+User-agent: *
+Disallow: /
+
+# 以下为常见爬虫的显式声明（部分爬虫对通配符支持不佳）
+User-agent: Baiduspider
+Disallow: /
+
+User-agent: Googlebot
+Disallow: /
+
+User-agent: Bingbot
+Disallow: /
+
+User-agent: Sogou web spider
+Disallow: /
+
+User-agent: 360Spider
+Disallow: /
+
+User-agent: YisouSpider
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: Applebot
+Disallow: /
