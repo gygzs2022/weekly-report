@@ -11,7 +11,7 @@
       </label>
       <label class="field wide"><span>别名（外部系统里的叫法，用逗号分隔）</span>
         <input type="text" name="alias" value="<?= e($row && isset($row['alias']) ? $row['alias'] : '') ?>" placeholder="如：研发中心,研发,研发部">
-        <span class="muted small">多维表格 / 飞书通讯录里如果用的是简称，填在这里，同步时就能自动对应到本部门。例如「旅投公司」→ 本部门。</span>
+        <span class="muted small">多维表格 / 飞书通讯录里如果用的是简称，填在这里，同步时就能自动对应到本部门。例如「研发中心」→ 本部门。</span>
       </label>
       <label class="field"><span>上级部门</span>
         <select name="parent_id">

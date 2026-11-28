@@ -333,7 +333,7 @@ class BaseSyncService
                     }
                     $deptId = isset($deptMap[$deptName]) ? $deptMap[$deptName] : 0;
                     if (!$deptId && $deptName !== '') {
-                        // 名字对不上时用「别名」匹配（如 旅投公司 → 示例子公司）
+                        // 名字对不上时用「别名」匹配（如 研发中心 → 研发部）
                         $local = OrgService::findDeptByName($deptName);
                         if ($local) { $deptId = (int) $local['id']; }
                     }

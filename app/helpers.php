@@ -349,7 +349,7 @@ function feishu_enabled()
     return App\Services\FeishuService::enabled();
 }
 
-/** 当前请求自动识别出的网站地址（如 https://zhibao.example.com 或 http://127.0.0.1:8080） */
+/** 当前请求自动识别出的网站地址（如 https://your-domain.example.com 或 http://127.0.0.1:8080） */
 function detected_base_url()
 {
     $https = (!empty($_SERVER['HTTPS']) && $_SERVER['HTTPS'] !== 'off')

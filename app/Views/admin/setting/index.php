@@ -14,7 +14,7 @@
           <input type="text" name="site_url" value="<?= e($siteUrl) ?>" placeholder="留空 = 自动识别当前访问地址">
           <span class="muted small">
             当前自动识别：<b><?= e($detected) ?></b>；保存后生效：<b><?= e($effective) ?></b><br>
-            留空即可（系统会跟着你访问的域名自动变）；只有在服务器前面有代理、或想让链接固定成某个正式域名时才需要填。例：<code>https://zhibao.gongmi.com</code>
+            留空即可（系统会跟着你访问的域名自动变）；只有在服务器前面有代理、或想让链接固定成某个正式域名时才需要填。例：<code>https://your-domain.com</code>
           </span>
         </label>
         <label class="field"><span>多公司模式</span>
